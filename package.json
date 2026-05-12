@@ -1,0 +1,12 @@
+{
+  "name": "zcp-pipeline-probe",
+  "version": "1.0.0",
+  "description": "ZCP Part 2 spike test repo — tag-trigger pipeline verification",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
